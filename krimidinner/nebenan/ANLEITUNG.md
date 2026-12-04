@@ -10,7 +10,7 @@ Birkenhöhe, Samstag, 16. Oktober 2004. Der Nachbarschaftsverein „Miteinander 
 
 Ihr seid die, die nach dem Fest geblieben sind. Jede und jeder von euch spielt eine Figur mit eigener Geschichte, eigenen Geheimnissen und eigenen Zielen. Manche von euch wissen mehr über diesen Verein als andere. Eine Person weiß, was in dem Büro wirklich geschah.
 
-**5 bis 10 Personen · etwa 3 bis 3,5 Stunden · eine Spielleitung, die mitspielen darf**
+**4 bis 10 Personen · etwa 3 bis 3,5 Stunden · eine Spielleitung, die mitspielen darf**
 
 *Themen des Abends: ein gewaltsamer Tod, seelische Krisen und Trauer, Druck in einer Gruppe. Wer etwas davon nicht am Tisch haben möchte, sagt es der Spielleitung vorher.*
 

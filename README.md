@@ -26,7 +26,7 @@ Jedes Spiel hat ein eigenes Spielprinzip.
 | 01 · **Der letzte Gast** | Sternwarte Eichenfels, heute | 4–10 | 2–2½ Std. | [`krimidinner/eichenfels/`](krimidinner/eichenfels/) |
 | 02 · **Abfahrt ins Dunkel** | Silberkamm-Express, 1929 | 6–8 | 3–3½ Std. | [`krimidinner/silberkamm/`](krimidinner/silberkamm/) |
 | 03 · **Vorhang aus Lügen** | Palais Mirage, 1958 | 6–10 | 3 Std. | [`krimidinner/mirage/`](krimidinner/mirage/) |
-| 04 · **Nebenan – Der stille Kreis** | Haus am Anger, 2004 | 5–10 | 3–3½ Std. | [`krimidinner/nebenan/`](krimidinner/nebenan/) |
+| 04 · **Nebenan – Der stille Kreis** | Haus am Anger, 2004 | 4–10 | 3–3½ Std. | [`krimidinner/nebenan/`](krimidinner/nebenan/) |
 
 Texte (`.md`) und `fall.json` sind die Quelle, `python3 krimidinner/engine/build_case.py <fall>` erzeugt daraus `js/content.js` und prüft den Fall vorher (`krimidinner/tools/check_case.py`). Aufbau und Norm: [`krimidinner/ENGINE.md`](krimidinner/ENGINE.md). Vorlage für Testabende: [`krimidinner/TESTPROTOKOLL.md`](krimidinner/TESTPROTOKOLL.md).
 

@@ -6,7 +6,7 @@
 |---|---|
 | Ort | Nachbarschaftshaus „Haus am Anger“, Birkenhöhe |
 | Datum | Samstag, 16. Oktober 2004, Herbstfest „12 Jahre Miteinander Birkenhöhe e. V.“ |
-| Spielerzahl | 5–10 |
+| Spielerzahl | 4–10 |
 | Runden | 4 + Finale mit zwei Entscheidungen |
 | Dauer | ca. 3–3,5 Stunden |
 | Opfer | Hanno Rabe (61), Gründer und Vorsitzender des Vereins |
@@ -32,7 +32,7 @@
 | 8 | R06 und andere Nicht-Täterrollen machten falsche Angaben zur Tatzeit. | Nur die Täterrolle darf über eigene Aufenthaltsorte und Handlungen im Tatzeitfenster bewusst lügen. Andere Rollen dürfen schweigen oder ausweichen, müssen bei einer freiwilligen konkreten Aussage aber wahrheitsgemäß bleiben. |
 | 9 | Nach 20:57 Uhr fehlte eine vollständige Bewegungsübersicht. | Abschnitt 9 und 10 führen alle zehn Rollen bis zum Auffinden, der medizinischen Erstversorgung und dem Ende des Polizeieinsatzes. |
 | 10 | Wiesners Reparaturgrund und Seiferts Motiv für den Fadendiebstahl waren zu knapp. | Wiesner ließ den Warnzettel bis zur formellen Abnahme am Montag hängen. Seifert nimmt den Faden aus einem Machtreflex, nicht um Linde zu schützen. |
-| 11 | Fotos von Wieland waren bei fünf Personen nicht verfügbar. | Wielands Digitalkamera bleibt nach dem Polizeieinsatz auf einem Tisch im Saal liegen. Kranz verwahrt sie; die drei Aufnahmen werden in Runde 4 als B22 vorgelegt. |
+| 11 | Fotos von Wieland waren bei vier Personen nicht verfügbar. | Wielands Digitalkamera bleibt nach dem Polizeieinsatz auf einem Tisch im Saal liegen. Kranz verwahrt sie; die drei Aufnahmen werden in Runde 4 als B22 vorgelegt. |
 | 12 | B12 wurde nur unpersönlich von „der Gruppe“ eingebracht. | Seifert erkennt in Runde 3 das Surren von 20:49 wieder und stößt die Suche im Auffangbehälter selbst an. |
 | 13 | Kranz’ Rückseite B17 war dramaturgisch nicht physisch verborgen. | Kranz faltet B2 nach der Vorstellung der Vorderseite mit der Rückseite nach innen und dreht das Blatt erst in Runde 4 um. |
 | 14 | B21 benannte den Rückgabekarton nicht präzise genug. | Hannos Brief nennt den Karton oben auf dem Schrank in seinem Büro und sagt, dass Seiferts Original von 1999 ganz obenauf liegt. |
@@ -78,7 +78,7 @@
 
 **Unveränderte Eckdaten**
 
-Herbstfest zum zwölfjährigen Bestehen des Vereins, Samstag, 16. Oktober 2004; Birkenhöhe; fünf bis zehn Spielende; vier Runden plus Finale; Hanno Rabe als Opfer; R03 Merle/Mattis Linde als Täterrolle. Die drei Außenfälle, die Doppelmanipulation des Archivs und das Finale mit einer zweiten moralischen Entscheidung bleiben erhalten. Die Fotos aus Wielands Digitalkamera sind ab jetzt auch bei fünf Personen als B22 verfügbar.
+Herbstfest zum zwölfjährigen Bestehen des Vereins, Samstag, 16. Oktober 2004; Birkenhöhe; vier bis zehn Spielende; vier Runden plus Finale; Hanno Rabe als Opfer; R03 Merle/Mattis Linde als Täterrolle. Die drei Außenfälle, die Doppelmanipulation des Archivs und das Finale mit einer zweiten moralischen Entscheidung bleiben erhalten. Die Fotos aus Wielands Digitalkamera sind ab jetzt auch bei fünf Personen als B22 verfügbar.
 
 ### 0.1 · Verbindliche Aussagen- und Geheimnisregeln
 
@@ -203,6 +203,7 @@ Um 23:00 sagt Kranz: „Morgen erzählen zehn Leute zehn verschiedene Geschichte
 | R04 Seifert | kam wegen des Termins um 21:00. „Ich gehe nicht, bevor ich meine Akte gesehen habe.“ |
 | R05 Hollmann | gehört zum Kassenabschluss mit Kranz und hat 1.800 € in einem Umschlag in der Tasche. |
 | R06 Rabe | wollte im Haus seines Vaters übernachten; die Schlüssel wurden mit Hannos Sachen mitgenommen. R06 will außerdem das Sakko des Vaters. |
+| R05 Hollmann | Zwei Aussagekarten (Phase 4 und 5, GASTGEBERHEFT A8): S. H. und die 1.800 €, Lindes Dosen-Alibi, der Streit um 20:44. B15 und B16 bleiben rollenunabhängig. |
 | R07 Özdemir | sieht, dass Fuchs und Seifert nicht allein sein sollten. |
 | R08 Wieland | Der Redaktionsschluss für die Sonntagsausgabe ist vorbei. Für die Geschichte ist die Nacht wertvoller. |
 | R09 Wiesner | schließt als Letzter Hoftor und Alarmanlage. Es ist sein Haus. |
@@ -346,7 +347,7 @@ Jedes Dokument hat eine Herkunft, einen Ort in dieser Nacht und einen Zeitpunkt,
 | R09 | Edda Wiesner | Enno Wiesner | Hausmeisterei | kennt Schlüssel und Räume, nicht den Kreis | Angst wegen der Leiter | blaue Arbeitsjacke | ab 9 |
 | R10 | Bärbel Klose | Bernd Klose | Mitglied seit 1997 | Mitglied; kennt die Geschichte des Kreises | schützt, zerbricht | braunes Tweedsakko | ab 10 |
 
-**Besetzung bei fünf Personen:** R01, R03, R04 kennen den Stillen Kreis; R02 und R05 sind Außenstehende. Das ergibt bereits bei Mindestbesetzung drei Eingeweihte und zwei Nicht-Mitglieder.
+**Besetzung bei vier Personen:** R01, R03, R04 kennen den Stillen Kreis; R02 ist die einzige Außenstehende. Das ergibt bei Mindestbesetzung drei Eingeweihte und eine Nicht-Eingeweihte; Kranz trägt die Außensicht allein, ihre Ziele und ihr Auftrag sind darauf ausgelegt. Ab fünf Personen kommt R05 als zweite Außenstehende dazu.
 
 **Kleidungsbeweis:** Auf dem Gruppenfoto von 19:15 trägt nur Linde eine dunkelgrüne Strickjacke. Özdemir bestätigt dieselbe Jacke um 20:38; Seifert sieht um 20:53 eine lange dunkle Strickjacke von hinten; Kranz sieht Linde um 21:17 in der grünen Strickjacke in der Bürotür. Linde hat das Haus nicht verlassen.
 
@@ -613,6 +614,7 @@ Alle Dokumente sind im gleichen Maßstab gezeichnet, damit man sie nebeneinander
 
 | Besetzung | Karten | Runde 4 |
 |---|---:|---:|
+| 4 Personen | 22, inklusive B19, B20 und B22 | 7 Karten, davon zwei kurze Aussagen und ein Fotopaket; dazu zwei Aussagekarten für R05 |
 | 5 Personen | 22, inklusive B19, B20 und B22 | 7 Karten, davon zwei kurze Aussagen und ein Fotopaket |
 | 10 Personen | 20, inklusive B22 und ohne B19/B20 | 5 Karten |
 
@@ -737,9 +739,9 @@ Das Finale hat zwei getrennte Abstimmungen. Die Täterfrage wird zuerst abgeschl
 
 ---
 
-## 17 · Spielbarkeit 5–10
+## 17 · Spielbarkeit 4–10
 
-Mit 5 Personen fehlen R06–R10. Die drei Eingeweihten (R01, R03, R04) stehen zwei Außenstehenden (R02, R05) gegenüber:
+Mit 4 Personen fehlen R05–R10. Die drei Eingeweihten (R01, R03, R04) stehen einer Außenstehenden (R02) gegenüber; bei der Abstimmung in B-5 ist ein 2:2 wahrscheinlich, dann entscheidet die Spielleitung. Mit 5 Personen fehlen R06–R10:
 
 | Fehlende Rolle | Ersatz |
 |---|---|
@@ -749,7 +751,7 @@ Mit 5 Personen fehlen R06–R10. Die drei Eingeweihten (R01, R03, R04) stehen zw
 | R06 | wird nicht als Spielerrolle besetzt und bleibt als nicht spielende Nebenfigur im Hintergrund: Ankunft, Klopfen und Rückkehr in den Saal bleiben Teil der Chronologie, werden aber nicht durch eine Spielenden-Aussage ergänzt. |
 | R08 Wieland | wird nicht als Spielerrolle besetzt, ist aber als eingeladene Presseperson beim Fest anwesend und nimmt die drei Fotos auf. Nach dem Polizeieinsatz lässt Wieland die Digitalkamera auf einem Tisch im Saal liegen. Kranz nimmt sie zur Verwahrung an sich und legt sie in Runde 4 zusammen mit B22 auf den Tisch. Die Fotos entfallen also nicht. |
 
-**Kleidung um 20:46 mit 5 Personen:** B4, B20, B22 (Aufnahmen 20:41, 20:42 und 20:51), Seifert (20:53) und Kranz (21:17).
+**Kleidung um 20:46 mit 4 oder 5 Personen:** B4, B20, B22 (Aufnahmen 20:41, 20:42 und 20:51), Seifert (20:53) und Kranz (21:17).
 
 **Pflichtwissen der Kernrollen:**
 
@@ -792,7 +794,7 @@ Mit 5 Personen fehlen R06–R10. Die drei Eingeweihten (R01, R03, R04) stehen zw
 12. Linde schaltet den Aktenvernichter wegen R06s Klopfen selbst aus, nicht wegen Überhitzung.
 13. R06 sagt wahrheitsgemäß „kurz vor neun“ oder verweigert die genaue Zeit; keine Nicht-Täterrolle lügt über die eigene Bewegung im Tatzeitfenster.
 14. Die Aussagenregeln aus Abschnitt 0.1 gelten verbindlich für alle Rollenhefte.
-15. B22 bündelt die drei zeitgestempelten Fotos von Wielands Digitalkamera und ist auch bei fünf Personen verfügbar.
+15. B22 bündelt die drei zeitgestempelten Fotos von Wielands Digitalkamera und ist auch bei vier Personen verfügbar.
 16. Kranz verwahrt die nach dem Polizeieinsatz auf dem Saaltisch vergessene Kamera; bei besetzter R08-Rolle kann Wieland sie in Runde 4 zurücknehmen.
 17. Seifert löst in Runde 3 den Fund von B12 durch die Erinnerung an das Surren um 20:49 selbst aus.
 18. Kranz hält die Rückseite B17 bis Runde 4 physisch verdeckt.

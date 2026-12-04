@@ -23,7 +23,7 @@ Den Fall löst du nicht, das machen die Gäste. **Du darfst mitspielen.** Deine 
 
 ## A2 · Vorbereitung (eine Woche bis zwei Tage vorher)
 
-- [ ] **Gäste einladen:** 5 bis 10 Personen. Der Abend dauert etwa 3 bis 3,5 Stunden mit Essen.
+- [ ] **Gäste einladen:** 4 bis 10 Personen. Der Abend dauert etwa 3 bis 3,5 Stunden mit Essen.
 - [ ] **Namen und Rollenvarianten eintragen.** Jede Person wählt frei, ob ihre Figur weiblich oder männlich dargestellt wird.
 - [ ] **Codes verteilen**, jeder Person ihren eigenen, nie offen in eine Gruppe.
 - [ ] **Anleitung mitschicken** (`ANLEITUNG`).
@@ -58,7 +58,8 @@ Die Rollen werden in dieser Reihenfolge besetzt. Nicht besetzte Rollen sind **Ne
 
 | Personen | besetzte Rollen |
 |---|---|
-| 5 | R01 Fuchs · R02 Kranz · R03 Linde · R04 Seifert · R05 Hollmann |
+| 4 | R01 Fuchs · R02 Kranz · R03 Linde · R04 Seifert |
+| 5 | + R05 Hollmann |
 | 6 | + R06 Rabe |
 | 7 | + R07 Özdemir |
 | 8 | + R08 Wieland |
@@ -72,7 +73,7 @@ Die Rollen werden in dieser Reihenfolge besetzt. Nicht besetzte Rollen sind **Ne
 | B19 Wiesners Aussage | mit FADEN, **nur wenn R09 fehlt** |
 | B20 Özdemirs Aussage | mit FADEN, **nur wenn R07 fehlt** |
 
-Aussagekarten für Nebenfiguren gibt es in diesem Fall nicht. Was von Wiesner und Özdemir gebraucht wird, steht auf B19 und B20.
+Was Wiesner und Özdemir wissen, steht auf B19 und B20. Für Hollmann (R05), die erst ab fünf Personen am Tisch sitzt, gibt es zwei Aussagekarten (siehe A8).
 
 **Wielands Kamera (B22)** liegt immer auf dem Tisch. Spielt niemand Wieland, legt Kranz sie in Runde 4 vor.
 
@@ -135,13 +136,14 @@ Rechne mit 3 bis 3,5 Stunden. Lange Diskussionen sind gut, kürze dann eher beim
 
 | Nebenfigur | Satz zum Vorlesen |
 |---|---|
+| R05 | „{R05: Svenja / Sören} Hollmann führt die Kasse des Vereins und hat heute die Tombola abgerechnet.“ |
 | R06 | „{R06: Fenja / Hauke} Rabe, Hannos {R06: Tochter / Sohn}, kam heute Abend aus Hamburg, zu spät.“ |
 | R07 | „{R07: Tamara / Tilo} Özdemir vom Stadtteilbüro hat heute in der Küche geholfen.“ |
 | R08 | „{R08: Viola / Vincent} Wieland vom Birkenhöher Anzeiger war für den Jubiläumsartikel da und hat fotografiert.“ |
 | R09 | „{R09: Edda / Enno} Wiesner ist seit 1993 Hausmeister im Haus am Anger.“ |
 | R10 | „{R10: Bärbel / Bernd} Klose ist seit der Gründung im Verein und hat heute die Tombola verteilt.“ |
 
-*(R01–R05 sind immer besetzt.)*
+*(R01–R04 sind immer besetzt.)*
 
 Dann sagt {R02: Beate / Benedikt} Kranz, wenn besetzt in eigenen Worten, sonst liest du vor: „Morgen erzählen zehn Leute zehn verschiedene Geschichten. Ich schließe nicht ab, bevor wir uns einig sind, was heute passiert ist.“
 
@@ -201,7 +203,7 @@ Dann sagt {R02: Beate / Benedikt} Kranz, wenn besetzt in eigenen Worten, sonst l
 
 ## Phase 5 · Der Stoß (ca. 40 Min.)
 
-> **Vorlesen:** „Ein Uhr nachts. Hollmann hat die Kassenmappe noch immer unter dem Arm. Auf der Kühlschranktür hängt der Küchendienstplan. Und Kranz hat seit Stunden ein gefaltetes Blatt in der Tasche.“
+> **Vorlesen:** „Ein Uhr nachts. Die Kassenmappe ist noch immer nicht abgerechnet. Auf der Kühlschranktür hängt der Küchendienstplan. Und Kranz hat seit Stunden ein gefaltetes Blatt in der Tasche.“
 
 **Losungswort: FADEN.** Es öffnet:
 - die Beweise B15 Lieferschein · B16 Küchendienstplan · B18 Der Faden · B22 Wielands Digitalkamera · dazu **B19** (wenn R09 fehlt) und **B20** (wenn R07 fehlt),
@@ -211,9 +213,9 @@ Die Rückseite von Kranz' Notizen (B17) kommt erst, wenn Kranz das Blatt umdreht
 
 **B22 sind Momentaufnahmen.** Die Fotos zeigen, wo drei Menschen um 20:41, 20:42 und 20:51 waren. Sie schließen keine Lücken. Leite daraus kein vollständiges Alibi ab, und verbessere die Gäste, wenn sie es tun.
 
-**Spannungsregel:** Lass die Beweise nicht sofort zusammenführen. Zuerst müssen sich Kranz, Hollmann und Seifert zu ihren eigenen Auslassungen erklären (Griff am Arm, Bürotür, Faden). Erst danach legt ihr Fälschung, Wege und Spur zusammen.
+**Spannungsregel:** Lass die Beweise nicht sofort zusammenführen. Zuerst müssen sich Kranz, Seifert und, wenn sie am Tisch sitzt, Hollmann zu ihren eigenen Auslassungen erklären (Griff am Arm, Bürotür, Faden). Erst danach legt ihr Fälschung, Wege und Spur zusammen.
 
-**Hinweis:** In dieser Runde legen Fuchs, Kranz, Seifert und Hollmann verbindlich etwas offen. Ist die Runde fast vorbei und das noch nicht geschehen, frag direkt: „Wer war heute zwischen 20:40 und 21:00 an einer Tür, und hat es noch nicht gesagt?“
+**Hinweis:** In dieser Runde legen Fuchs, Kranz, Seifert und, falls besetzt, Hollmann verbindlich etwas offen. Ist die Runde fast vorbei und das noch nicht geschehen, frag direkt: „Wer war heute zwischen 20:40 und 21:00 an einer Tür, und hat es noch nicht gesagt?“
 
 ---
 
@@ -247,6 +249,15 @@ Ich klage an: ____________________
 Warum (Motiv): ____________________
 Welche Papiere zeigen die Fälschung: ____________________
 ```
+
+## A8 · Wissen der Nebenfiguren
+
+Hollmann sitzt erst ab fünf Personen am Tisch. Fehlt sie, geht ihr Wissen nicht verloren: **In der App erscheinen diese Sätze als Aussagekarten bei allen Gästen**, zusammen mit den Beweisen der Runde (Phase 4 mit VORDRUCK, Phase 5 mit FADEN). Du musst nichts vorlesen. **Ohne Handys:** Die Aussagekarten werden mit den Beweiskarten gedruckt; leg sie mit der Runde auf den Tisch. Die übrigen Nebenfiguren haben keine Aussagekarten. Was von Wiesner und Özdemir gebraucht wird, steht auf B19 und B20.
+
+| Rolle | Phase | Zum Vorlesen |
+|---|---|---|
+| R05 | 4 | „Hollmann ist das ‚S. H.‘ im schwarzen Buch. Im August hat {R05: sie / er} 1.800 € aus dem Topf ‚Ferienfahrt‘ genommen, um eine Mietschuld zu bezahlen, und das Geld längst zurückgelegt. Hanno hat {R05: sie / ihn} um 20:15 an der Garderobe eingeladen, Donnerstag zur Runde zu kommen. Mit Hannos Tod hat das nichts zu tun.“ |
+| R05 | 5 | „Hollmann zählte von 20:35 bis 21:05 an der Kassenecke die Tombola-Kasse und die Spendendose, die vom Büfett dorthin kam. Um 20:44 ging {R05: sie / er} zur Bürotür und hörte Hanno drinnen laut sagen: ‚Um neun erfährt {R04: sie / er} es. Von mir!‘ Die andere Stimme war leise. Um 21:07 schaltete {R05: sie / er} den Kaffeeautomaten ein.“ |
 
 ## A7 · Wenn es stockt
 
@@ -309,8 +320,8 @@ Keine Karte allein überführt Linde. Erst die drei Wege zusammen sind zwingend.
 
 **Weg B · Die Wege**
 1. Linde sagte: „Ich war ab 20:40 in der Küche und habe den Kaffee vorbereitet.“ Özdemir oder B20: Linde ging um 20:38 und kam um 20:57 zurück. B16: Der Kaffee lief erst ab 21:07.
-2. „Ich habe um 20:40 die Spendendose aus dem Beratungsraum geholt, danach war ich in der Küche.“ Die Dose stand auf dem Büfett (B4) und lag von 20:35 bis 21:05 bei Hollmann.
-3. Fuchs sah um 20:40 eine dunkle Strickjacke ins Büro gehen. Hollmann hörte um 20:44 den Streit.
+2. „Ich habe um 20:40 die Spendendose aus dem Beratungsraum geholt, danach war ich in der Küche.“ Die Dose stand auf dem Büfett (B4) und lag von 20:35 bis 21:05 bei Hollmann (Hollmann selbst oder ihre Aussagekarte, A8).
+3. Fuchs sah um 20:40 eine dunkle Strickjacke ins Büro gehen. Hollmann hörte um 20:44 den Streit (selbst oder per Aussagekarte).
 4. Aktenvernichter von 20:48 bis 20:52: Seifert, R06, Wiesner oder B19. Seifert sah um 20:53 die lange dunkle Strickjacke ins WC gehen.
 
 **Weg C · Die Spur**
@@ -323,7 +334,7 @@ Keine Karte allein überführt Linde. Erst die drei Wege zusammen sind zwingend.
 | Linde sagt | Was dagegen spricht |
 |---|---|
 | „Ich war ab 20:40 in der Küche und habe den Kaffee vorbereitet.“ | Özdemir oder B20, B16 |
-| „Ich habe um 20:40 die Spendendose aus dem Beratungsraum geholt, danach war ich in der Küche.“ | B4, Hollmann |
+| „Ich habe um 20:40 die Spendendose aus dem Beratungsraum geholt, danach war ich in der Küche.“ | B4, Hollmann (oder ihre Aussagekarte) |
 | „Hanno hat die Akte 2003 selbst eingesehen und bestätigt.“ | Das stimmt, aber er hat sie nicht gemacht (B12), und die Vordrucke hatte Linde (B15). |
 
 ## B-4 · Die übrigen Geheimnisse
@@ -342,7 +353,7 @@ Keine Karte allein überführt Linde. Erst die drei Wege zusammen sind zwingend.
 
 ## B-5 · Die zweite Entscheidung: Was wird aus dem Kreis?
 
-Nach Hannos Brief stimmen alle ab (Mehrheit, bei Gleichstand entscheidet die Spielleitung). Stell vorher die Fragen in den Raum:
+Nach Hannos Brief stimmen alle ab (Mehrheit, bei Gleichstand entscheidet die Spielleitung; mit vier Personen steht es leicht 2:2). Stell vorher die Fragen in den Raum:
 - Wer hat ein Recht darauf, die eigene Wahrheit zurückzubekommen?
 - Dürfen die anderen erfahren, was über sie gesammelt wurde?
 - Wird das Archiv vernichtet oder als Beweis gesichert?

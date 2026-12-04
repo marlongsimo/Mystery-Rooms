@@ -1,6 +1,6 @@
 /*
  * Krimidinner Fall 04 „Nebenan – Der stille Kreis“ auf der gemeinsamen Engine – Ablauf im Browser
- * 5 Personen anlegen → Codes v2 → alle Rollen öffnen (Varianten, kein Kreis-Wissen bei Nicht-Mitgliedern vor Runde 2) →
+ * 4 Personen anlegen → Codes v2 → alle Rollen öffnen (Varianten, kein Kreis-Wissen bei Nicht-Mitgliedern vor Runde 2) →
  * Reiter „Haus“ → LEITER, STILLE, VORDRUCK, FADEN, ZURÜCK → bedingte Karten B19/B20 → geführter Ablauf → Druck →
  * 10 Personen (R06–R10 beide Varianten) → Codes anderer Fälle.
  * Aufruf: python3 -m http.server 8765 &  ·  node krimidinner/nebenan/tests/nebenan.test.js
@@ -23,20 +23,20 @@ const MEMBERS = ['R01', 'R03', 'R04', 'R10'];
 
   const H = await page();
   await H.goto(URL);
-  check(/Nebenan/.test(await H.textContent('h1')) && /5–10 Personen/.test(await H.textContent('.lead')), 'Startseite: Titel und 5–10 Personen');
+  check(/Nebenan/.test(await H.textContent('h1')) && /4–10 Personen/.test(await H.textContent('.lead')), 'Startseite: Titel und 4–10 Personen');
   await H.click('a[href="#anlegen"]'); await H.waitForSelector('[data-name]');
-  check((await H.$$('[data-name]')).length === 5, 'Anlegen beginnt mit 5 Personen');
-  const names = ['Anna', 'Ben', 'Cem', 'Dora', 'Emil'];
-  for (let i = 0; i < 5; i++) await H.fill(`[data-name="${i}"]`, names[i]);
+  check((await H.$$('[data-name]')).length === 4, 'Anlegen beginnt mit 4 Personen');
+  const names = ['Anna', 'Ben', 'Cem', 'Dora'];
+  for (let i = 0; i < 4; i++) await H.fill(`[data-name="${i}"]`, names[i]);
   await H.click('[data-v="1|1"]');
   await H.click('[data-deal]'); await H.waitForSelector('.bigcode');
   const host = await H.evaluate(() => JSON.parse(localStorage.getItem('kd_neb_host')));
   check(host.people.every((p) => /^[0-9A-Z]{3}-[0-9A-Z]{3}-[0-9A-Z]{3}$/.test(p.code)), 'Codes im Format XXX-XXX-XXX');
   const dec = await H.evaluate((h) => h.people.map((p) => KD.decode(p.code)), host);
-  check(JSON.stringify(dec.map((d) => d.role).sort()) === JSON.stringify(['R01', 'R02', 'R03', 'R04', 'R05']), 'Besetzung für 5: R01–R05, Täterrolle R03 dabei');
+  check(JSON.stringify(dec.map((d) => d.role).sort()) === JSON.stringify(['R01', 'R02', 'R03', 'R04']), 'Besetzung für 4: R01–R04, Täterrolle R03 dabei');
 
   const by = {};
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < 4; i++) {
     const P = await page();
     await P.goto(URL + '#c=' + host.people[i].code.replace(/-/g, '')); await P.waitForSelector('.doc');
     const d = dec[i]; by[d.role] = P;
@@ -90,10 +90,11 @@ const MEMBERS = ['R01', 'R03', 'R04', 'R10'];
   check(/Linde/.test(await H.textContent('.hostdoc')) && !OPEN.test(await H.textContent('.hostdoc')), 'Lösung nennt Linde, ohne Klammern');
   await H.evaluate(() => { window.print = () => {}; });
   await H.click('[data-tab="druck"]'); await H.click('[data-p="cards"]');
-  check((await H.$$eval('#print .ecard:not(.npc-card)', (c) => c.length)) === 22, 'Druck bei 5 Personen: 22 Beweiskarten');
+  check((await H.$$eval('#print .ecard:not(.npc-card)', (c) => c.length)) === 22, 'Druck bei 4 Personen: 22 Beweiskarten');
+  check((await H.$$eval('#print .npc-card', (c) => c.length)) === 2 && /Hollmann/.test(await H.textContent('#print .npc-card')), 'Druck bei 4 Personen: zwei Aussagekarten für R05 Hollmann');
 
-  const t = await H.evaluate(() => [5, 7, 9, 10].map((n) => ({ n, b19: KD.cardsFor(5, n, false).includes('B19'), b20: KD.cardsFor(5, n, false).includes('B20'), b22: KD.cardsFor(5, n, false).includes('B22') })));
-  check(t[0].b19 && t[0].b20 && t[1].b19 && !t[1].b20 && !t[2].b19 && !t[3].b19 && !t[3].b20 && t.every((x) => x.b22), 'B19 nach Wiesner, B20 nach Özdemir, B22 immer');
+  const t = await H.evaluate(() => [4, 5, 7, 9, 10].map((n) => ({ n, b19: KD.cardsFor(5, n, false).includes('B19'), b20: KD.cardsFor(5, n, false).includes('B20'), b22: KD.cardsFor(5, n, false).includes('B22') })));
+  check(t[0].b19 && t[0].b20 && t[1].b19 && t[1].b20 && t[2].b19 && !t[2].b20 && !t[3].b19 && !t[4].b19 && !t[4].b20 && t.every((x) => x.b22), 'B19 nach Wiesner, B20 nach Özdemir, B22 immer');
 
   // 10 Personen: R06–R10 vollständig lesbar, Nicht-Mitglieder ohne Kreis-Wissen vor Runde 2
   for (const [ri, rid] of [[5, 'R06'], [6, 'R07'], [7, 'R08'], [8, 'R09'], [9, 'R10']]) {

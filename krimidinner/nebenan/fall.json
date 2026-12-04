@@ -3,7 +3,7 @@
   "nr": 4,
   "title": "Nebenan – Der stille Kreis",
   "players": {
-    "min": 5,
+    "min": 4,
     "max": 10
   },
   "store": "kd_neb_",

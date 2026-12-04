@@ -58,7 +58,7 @@ window.MR_SEITEN = {
     "krimidinner-nebenan": {
       intro: "Oktober 2004: das Herbstfest eines Nachbarschaftsvereins. Der Gründer stürzt im Büro von der Leiter. Was wie ein Unfall aussieht, führt in einen Raum, den nicht alle am Tisch kennen.",
       wen: "Für Runden, die Geheimnisse, Papierspuren und eine Entscheidung am Ende mögen.",
-      team: "5–10 Personen am Tisch, die Spielleitung spielt mit.",
+      team: "4–10 Personen am Tisch, die Spielleitung spielt mit.",
       tipp: "Strickjacke, Cordhose oder Fleecepulli, und ein Notizblock für die Zeitleiste.",
       mehr: "Zehn Figuren, ein Hausplan, Dokumente zum Vergleichen und Zusammensetzen, vier Runden und ein Finale mit zwei Entscheidungen. Rollen per Handy oder ausgedruckt, Gastgeberheft mit Ablauf und Vorlesetexten.",
     },

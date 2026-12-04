@@ -138,7 +138,7 @@ Die sieben Sätze, die alle Mitglieder kennen:
 ## Runde 4 · Der Stoß
 
 - Der Dienstplan und Özdemir widerlegen deine Küche. **Zweite Linie:** „Ich habe um 20:40 die Spendendose aus dem Beratungsraum geholt, danach war ich in der Küche.“ Auch das betrifft deine eigenen Wege im Tatzeitfenster und ist erlaubt.
-- Hollmann wird sagen, die Dose lag von 20:35 bis 21:05 bei {R05: ihr / ihm}. Dann weichst du aus: „Ich war für die Archivpflege zuständig. Hanno hat die Akte 2003 selbst eingesehen und bestätigt. Mehr sage ich dazu nicht.“ Beides stimmt.
+- Hollmann wird sagen (sitzt {R05: sie / er} nicht am Tisch: ihre Aussagekarte in Runde 4), die Dose lag von 20:35 bis 21:05 bei {R05: ihr / ihm}. Dann weichst du aus: „Ich war für die Archivpflege zuständig. Hanno hat die Akte 2003 selbst eingesehen und bestätigt. Mehr sage ich dazu nicht.“ Beides stimmt.
 - Wenn der Faden auf den Tisch kommt und jemand deinen Ärmel sehen will: Zeig ihn. Dann schweigst du.
 - Bleib dabei, bis die Anklagen abgegeben sind.
 

@@ -60,7 +60,7 @@ Von Hannos Donnerstagsrunde im Beratungsraum weißt du nur, dass es sie gibt. Er
 ## Vertraulich · Deine Ziele
 
 1. **Persönlich:** Vorsitz werden und den Verein retten, mit oder ohne Haus am Anger.
-2. **Zu einer anderen Person:** {R05: Svenja / Sören} Hollmann hast du als Kasse geholt. Seit Wochen stimmt da etwas nicht. Heute Nacht wird gezählt.
+2. **Zu einer anderen Person:** {R05: Svenja / Sören} Hollmann hast du als Kasse geholt. Seit Wochen stimmt da etwas nicht. Heute Nacht wird gezählt. Sitzt Hollmann nicht am Tisch, zählst du allein; dann gilt: Am Ende des Abends soll bekannt sein, was mit der Kasse nicht stimmte (ihre Aussagekarte in Runde 3).
 3. **Zum Fall:** Morgen um neun sitzen alle bei der Polizei. **Du willst vorher wissen, was heute passiert ist.** Um 23:00 sagst du: „Morgen erzählen zehn Leute zehn verschiedene Geschichten. Ich schließe nicht ab, bevor wir uns einig sind, was heute passiert ist.“
 
 ## Runde 1 · Der Sturz
@@ -82,7 +82,7 @@ Von Hannos Donnerstagsrunde im Beratungsraum weißt du nur, dass es sie gibt. Er
 
 - Das grüne Heft (B14): Brodersen wurde 2001 von Hanno erpresst. **Jetzt verstehst du:** Brodersen hat dich benutzt, um sich zu rächen. Dein Deal war seine Rache.
 - {R03: Merle / Mattis} Linde wird erzählen, {R03: sie / er} habe um 20:24 gehört, wie du sagtest: „Dann bist du raus, Hanno. So oder so.“ Das stimmt. Du musst dich erklären.
-- **Dein Auftrag in dieser Runde:** Im grünen Heft steht „Montag Kassenprüfung offen, Kranz informieren“. Frag {R05: Svenja / Sören} Hollmann, was du über die Kasse hättest erfahren sollen.
+- **Dein Auftrag in dieser Runde:** Im grünen Heft steht „Montag Kassenprüfung offen, Kranz informieren“. Frag {R05: Svenja / Sören} Hollmann, was du über die Kasse hättest erfahren sollen. Sitzt Hollmann nicht am Tisch, lies ihre Aussagekarte vor und frag {R01: Janne / Lasse} Fuchs und {R04: Karla / Karl} Seifert, ob in der Runde auch über Geld gesprochen wurde.
 - Behalte das gefaltete Blatt weiterhin bei dir.
 
 ## Runde 4 · Der Stoß

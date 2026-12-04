@@ -179,7 +179,7 @@ window.MR_GAMES = [
     teaser: "Oktober 2004, Herbstfest eines Nachbarschaftsvereins. Der Gründer stürzt im Büro von der Leiter, ein tragischer Unfall. Bis jemand die Tür neben seinem Büro öffnet.",
     duration: "ca. 3 Std.",
     difficulty: 3,
-    players: "5–10 Personen",
+    players: "4–10 Personen",
     age: "ab 14 Jahren",
     status: "spielbar",
     isNew: true,

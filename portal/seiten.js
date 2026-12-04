@@ -62,6 +62,13 @@ window.MR_SEITEN = {
       tipp: "Strickjacke, Cordhose oder Fleecepulli, und ein Notizblock für die Zeitleiste.",
       mehr: "Zehn Figuren, ein Hausplan, Dokumente zum Vergleichen und Zusammensetzen, vier Runden und ein Finale mit zwei Entscheidungen. Rollen per Handy oder ausgedruckt, Gastgeberheft mit Ablauf und Vorlesetexten.",
     },
+    "krimidinner-schneebruch": {
+      intro: "Februar 2017: ein Chalet im Schneesturm, die Straße gesperrt, kein Netz. Der Hausherr liegt am Morgen tot in der Jägerstube. Was nach einem Unfall mit dem Kachelofen aussieht, hat eine Vorgeschichte am Gamsjoch.",
+      wen: "Für kleine Runden, die einen dichten, kurzen Abend mit einem klaren Rätsel mögen.",
+      team: "4–6 Personen am Tisch, die Spielleitung spielt mit.",
+      tipp: "Wollpullover, Fleece oder Daunenweste, und ein Notizblock für die Zeitleiste der Nacht.",
+      mehr: "Sechs Figuren, ein Grundriss, Dokumente zum Vergleichen, vier Runden und ein Finale mit zwei Entscheidungen. Rollen per Handy oder ausgedruckt, Gastgeberheft mit Ablauf und Vorlesetexten.",
+    },
     "krimidinner-mirage": {
       intro: "November 1958: die letzte Vorstellung im Varieté Palais Mirage. Der Impresario liegt hinter dem Spiegelkabinett, obwohl er um 21:58 noch aus der Loge gegrüßt hat.",
       wen: "Für Runden, die Bühnenzauber und eine gute Täuschung mögen.",
@@ -134,7 +141,7 @@ window.MR_SEITEN = {
         ["Was brauchen wir?", "Eine Spielleitung, die mitspielt, Essen und Getränke, Handys oder einen Drucker. Kostüme sind freiwillig, jede Rolle schlägt Kleidung und ein Requisit vor."],
         ["Was, wenn wir weniger Gäste als Rollen sind?", "Figuren, die niemand spielt, werden zu Nebenfiguren. Ihr Wissen kommt als Aussagekarte zu den Beweisen, damit der Fall lösbar bleibt."],
         ["Geht es auch ganz ohne Handy?", "Ja. Rollenblätter, Beweiskarten, Gastgeberheft und Anleitung lassen sich ausdrucken."],
-        ["Ist das kostenlos?", "Ja, alle drei Fälle mit allen Unterlagen."],
+        ["Ist das kostenlos?", "Ja, alle fünf Fälle mit allen Unterlagen."],
       ],
       cross: ["online-escape-room-kostenlos", "Lieber online rätseln? Kostenlose Online Escape Rooms"],
     },

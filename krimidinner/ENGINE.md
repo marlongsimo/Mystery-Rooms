@@ -162,7 +162,7 @@ Eine Datei je Fall. Alles, was nicht Text ist, steht hier. Beispiel Eichenfels, 
 | Salz | 6 | Zufall, verschleiert die übrigen Felder |
 | Prüfsumme | 8 | über alle Felder, mit dem Salz gemischt |
 
-Bei 10 Rollen ergibt das 43 Bit, also **9 Zeichen: `XXX-XXX-XXX`**. Bei 16 Rollen sind es 10 Zeichen. Tippfehler fängt die Prüfsumme zu 99,6 % ab (vorher 98,4 %).
+Bei 10 Rollen ergibt das 43 Bit, also **9 Zeichen: `XXX-XXX-XXX`**. Bei 16 Rollen sind es 10 Zeichen. Tippfehler fängt die Prüfsumme zu 99,6 % ab (vorher 98,4 %). Bei höchstens 6 Rollen sind es 8 Zeichen (`XXX-XXX-XX`, so bei Schneebruch); die Engine akzeptiert Codes ab 8 Zeichen.
 
 **Ablauf beim Öffnen:**
 1. Hat der Code 6 Zeichen, ist er ein **Eichenfels-v1-Code** und wird mit dem alten Verfahren gelesen. Er bleibt dauerhaft gültig.
@@ -365,6 +365,7 @@ Umgesetzt sind die Engine, Code v2, die gemeinsame Live-Kennung und beide Fälle
 | `silberkamm/tests/silberkamm.test.js` | 51 |
 | `mirage/tests/mirage.test.js` | 52 |
 | `nebenan/tests/nebenan.test.js` | 48 |
+| `schneebruch/tests/schneebruch.test.js` | 35, mit sechs Rollen (Code-Länge 8 Zeichen) |
 
 Ein gemeinsames `tests/engine.test.js` (Abschnitt 10) gibt es nicht. Die Tests je Fall decken die Engine mit ab. Sie laufen auch ohne Server: `BASE=file://$PWD node krimidinner/<fall>/tests/<fall>.test.js`.
 

@@ -64,7 +64,7 @@
   function decode(code) {
     const s = clean(code);
     if (s.length === 6) return F.codeV1 ? decodeV1(s) : null;
-    if (s.length < 9 || s.length > 12) return null;
+    if (s.length < 8 || s.length > 12) return null;
     let v = 0n; for (const ch of s) { const k = ALPHA.indexOf(ch); if (k < 0) return null; v = v * 32n + BigInt(k); }
     const c = Number(v & 255n), salt = Number((v >> 8n) & 63n), width = s.length * 5 - 14;
     const payload = (v >> 14n) ^ mask(salt, width);
